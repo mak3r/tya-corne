@@ -73,6 +73,7 @@ SIMPLE = {
     "KC_TRNS": "&trans", "KC_NO": "&none",
     "QK_BOOT": "&bootloader", "QK_CAPS_WORD_TOGGLE": "&caps_word",
     "KC_BTN1": "&mkp LCLK", "KC_BTN2": "&mkp RCLK", "KC_BTN3": "&mkp MCLK",
+    "KC_BTN4": "&mkp MB4", "KC_BTN5": "&mkp MB5",
     "KC_MS_LEFT": "&mmv MOVE_LEFT", "KC_MS_DOWN": "&mmv MOVE_DOWN",
     "KC_MS_UP": "&mmv MOVE_UP", "KC_MS_RIGHT": "&mmv MOVE_RIGHT",
     "KC_MS_WH_LEFT": "&msc SCRL_LEFT", "KC_MS_WH_DOWN": "&msc SCRL_DOWN",
